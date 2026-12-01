@@ -55,4 +55,4 @@ tempfile.workspace = true
 # `#[cfg(test)] mod tests` in src/audit.rs. Never a [dependencies] entry
 # (task-20-rulings.md ruling 2); CLAUDE.md: the Kiro database is opened only
 # through KiroDb::open_read_only.
-rusqlite = { version = "0.40.2", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }

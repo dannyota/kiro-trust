@@ -13,7 +13,7 @@ categories.workspace = true
 
 [dependencies]
 kiro-trust-net.workspace = true
-rusqlite = { version = "0.40.2", features = ["bundled", "hooks"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "hooks"] }
 secrecy.workspace = true
 serde.workspace = true
 serde_json.workspace = true
